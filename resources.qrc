@@ -1,0 +1,9 @@
+<RCC>
+    <qresource prefix="/icons">
+        <file>app_icon.png</file>
+        <file>plus-square.svg</file>
+        <file>target.svg</file>
+        <file>sparkles.svg</file>
+        <file>search.svg</file>
+    </qresource>
+</RCC>
